@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/
+/code/results/
+/code/figures/
+*.csv
+*.json
+*.pdf
+*.png
+*.npy
+*.npz
+*.zip
+*.log
